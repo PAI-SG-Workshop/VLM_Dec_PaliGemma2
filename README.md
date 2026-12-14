@@ -1,4 +1,4 @@
-# VLM_Decoder_PaliGemma2
+# VLM_Dec_PaliGemma2
 
 **PaliGemma 2 3B (224) fine-tuned on synthetic VQA - tensor test and convergence (PAI-SG VLM/VLA Wave 1)**
 
